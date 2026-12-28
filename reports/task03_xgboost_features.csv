@@ -1,0 +1,6 @@
+Feature,Importance
+numeric__credit_score,0.110939085
+categorical__loan_purpose_Home,0.0980062
+numeric__loan_amount,0.08705922
+numeric__annual_income,0.07817004
+numeric__application_year,0.07529872

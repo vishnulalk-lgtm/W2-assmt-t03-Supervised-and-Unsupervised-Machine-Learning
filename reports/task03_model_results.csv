@@ -1,0 +1,5 @@
+Model,Validation Score
+Logistic Regression,0.6125
+Decision Tree,0.6125
+Random Forest,0.5791666666666667
+XGBoost,0.6

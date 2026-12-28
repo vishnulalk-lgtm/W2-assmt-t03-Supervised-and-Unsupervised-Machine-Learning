@@ -1,0 +1,6 @@
+Feature,Importance
+numeric__credit_score,0.19292322125393083
+numeric__loan_amount,0.1645556070206389
+numeric__annual_income,0.15882357901898236
+numeric__age,0.11089691502332286
+numeric__employment_length,0.09591025286426483
