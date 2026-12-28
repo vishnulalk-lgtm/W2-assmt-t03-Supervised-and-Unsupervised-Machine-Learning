@@ -76,7 +76,6 @@ Task03/
 ├── task03.py
 ├── requirements.txt
 ├── README.md
-└── .gitignore
 ```
 
 ## Outputs
